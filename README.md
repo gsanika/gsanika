@@ -19,7 +19,7 @@ I am a Computer Science engineering student who enjoys building practical produc
 - Building accessible and assistive AI applications
 - Working with **Python, Java, JavaScript, React, Node.js, and MongoDB**
 - Exploring **NLP, RAG, LangChain, LangGraph, and Transformer models**
-- Open to learning, collaboration, and meaningful software projects
+- Open to collaborating on accessible software and practical AI projects
 
 ## Featured Projects
 
