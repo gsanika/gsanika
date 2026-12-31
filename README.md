@@ -25,12 +25,14 @@ I am a Computer Science engineering student who enjoys building practical produc
 
 | Project | What it does | Tech |
 |---|---|---|
-| [BhasiniBridge](https://github.com/gsanika/BhasiniBridge) | AI-powered application that helps people with dysarthria communicate more clearly through speech recognition and synthesis. | AI, Python, Speech |
-| [AI Fitness Trainer](https://github.com/gsanika/Ai-Fitness-Trainee) | Uses a webcam and pose detection to count exercise repetitions and provide live posture feedback. | Python, OpenCV, MediaPipe |
+| [Ragnarok](https://github.com/gsanika/Ragnarok) | Always-on personal AI agent that runs on local models. | Python, Ollama |
+| [DocuMind](https://github.com/gsanika/DocuMind) · [demo](https://documind-ft6ulfeyrwweucgcdnlxnp.streamlit.app) | Ask questions about your PDF documents. | FLAN-T5, LoRA, FAISS, FastAPI |
+| [LangConverter](https://github.com/gsanika/LangConvereter) · [demo](https://langconvereter-kuvxixzjsucwxzhk9jjbbi.streamlit.app/) | Live side-by-side speech translation. | Python, Streamlit |
+| [AI Fitness Trainer](https://github.com/gsanika/Ai-Fitness-Trainee) · [demo](https://ai-fitness-trainee-aoiwhzwihfso3yvf8abwzs.streamlit.app/) | Counts exercise repetitions from a webcam and gives posture feedback. | Python, OpenCV, MediaPipe |
 | [VoiceLab](https://github.com/gsanika/VoiceLab) | Collects speech data from people with dysarthria to support model training. | Python, AI, Data |
-| [Laptop Price Predictor](https://github.com/gsanika/Laptop-Price-Predictor) | Predicts laptop prices from hardware configuration using machine learning. | Python, ML, Streamlit |
-| [Sanika Portfolio](https://github.com/gsanika/Sanika-portfolio) | Personal portfolio featuring web, full-stack, and Android projects. | HTML, CSS, JavaScript, Node.js, MongoDB |
-| [Leave Form App](https://github.com/gsanika/Leave-Form-app) | Android-based hostel leave management system. | Java, Android, XML, Firebase |
+| [Laptop Price Predictor](https://github.com/gsanika/Laptop-Price-Predictor) | Predicts laptop prices from hardware configuration. | Python, ML, Streamlit |
+| [Leave Form App](https://github.com/gsanika/Leave-Form-app) | Android hostel leave management. | Java, XML, Firebase |
+| [Portfolio](https://github.com/gsanika/Sanika-portfolio) | My personal portfolio site. | HTML, CSS, JavaScript |
 
 ## Tech Stack
 
